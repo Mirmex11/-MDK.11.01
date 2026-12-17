@@ -69,6 +69,8 @@ connectionString="Data Source=ИМЯ_СЕРВЕРА;Initial Catalog=ChudoObuv;In
 
 ## Шаг 5. Создать резервную копию базы
 
+Файл ChudoObuv.bak уже находится в папке `Database\Backup`
+
 Сначала выполните шаг 1. Если при проверке вы меняли заказы и хотите сохранить исходные данные, выполните `ChudoObuv.sql` ещё раз.
 
 **Скриптом:**
